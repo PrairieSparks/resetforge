@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resetforge"
+version = "0.1.0"
+description = "Resettable workspace sandbox & DataFlow-style long-horizon agent reasoning data synthesis toolkit for ModelScope AI Hackathon Tour 2027 (Track 8: OpenDCAI@PKU)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "PrairieSparks"}]
+keywords = ["llm", "agent", "long-horizon", "data-centric-ai", "dataflow", "benchmark", "rlvr", "sft"]
+
+[project.scripts]
+resetforge = "resetforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["resetforge*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
